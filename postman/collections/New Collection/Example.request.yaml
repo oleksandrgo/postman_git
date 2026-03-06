@@ -1,0 +1,20 @@
+$kind: http-request
+name: Example
+url: https://qauto.forstudy.space/api/auth/signup
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"{{$randomFirstName}}\",\r
+
+    \  \"lastName\": \"{{$randomLastName}}\",\r
+
+    \  \"email\": \"{{$randomEmail}}\",\r
+
+    \  \"password\": \"Qwerty12346902\",\r
+
+    \  \"repeatPassword\": \"Qwerty12346902\"\r
+
+    }"
+order: 1772829268057
